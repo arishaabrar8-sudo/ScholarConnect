@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | ScholarConnect</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                Scholar<span>Connect</span>
+            </div>
+
+            <p class="menu-heading">MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-link active">
+                    <span>▦</span> Overview
+                </a>
+
+                <a href="index.html#scholarships" class="nav-link">
+                    <span>⌕</span> Browse Scholarships
+                </a>
+
+                <a href="#saved" class="nav-link">
+                    <span>☆</span> Saved Scholarships
+                </a>
+
+                <a href="#profile" class="nav-link">
+                    <span>♙</span> My Profile
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <button id="logoutBtn" class="logout-btn">
+                    ↪ Logout
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Header -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Student Dashboard</h2>
+                    <p>Manage your scholarship journey.</p>
+                </div>
+
+                <div class="student-info">
+                    <div class="student-avatar" id="studentAvatar">
+                        S
+                    </div>
+
+                    <div>
+                        <h4 id="studentName">Student</h4>
+                        <p id="studentEmail">Loading...</p>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div>
+                    <p class="welcome-small">STUDENT PORTAL</p>
+
+                    <h1>
+                        Welcome back,
+                        <span id="welcomeName">Student</span>!
+                    </h1>
+
+                    <p>
+                        Explore opportunities and discover
+                        scholarships for your future.
+                    </p>
+
+                    <a href="index.html#scholarships" class="explore-btn">
+                        Explore Scholarships →
+                    </a>
+                </div>
+
+                <div class="welcome-icon">
+                    🎓
+                </div>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">🎓</div>
+                    <div>
+                        <p>Available Scholarships</p>
+                        <h2 id="totalScholarships">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">☆</div>
+                    <div>
+                        <p>Saved Scholarships</p>
+                        <h2 id="savedScholarships">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">✓</div>
+                    <div>
+                        <p>Account Status</p>
+                        <h2 class="verified-text">Verified</h2>
+                    </div>
+                </div>
+
+            </section>
+<div class="scholarship-filters">
+
+    <input
+        type="text"
+        id="searchScholarship"
+        placeholder="Search by title or provider..."
+    >
+
+    <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="Merit-Based">Merit-Based</option>
+        <option value="Need-Based">Need-Based</option>
+        <option value="International">International</option>
+        <option value="Fully Funded">Fully Funded</option>
+    </select>
+
+    <select id="countryFilter">
+        <option value="">All Countries</option>
+    </select>
+
+</div>
+
+<p id="resultCount"></p>
+            <!-- Recent Scholarships -->
+            <section class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Available Scholarships</h2>
+                        <p>Explore the latest opportunities.</p>
+                    </div>
+
+                    <a href="index.html#scholarships">
+                        View All →
+                    </a>
+                </div>
+
+                <div id="scholarshipList" class="scholarship-grid">
+
+                    <p>Loading scholarships...</p>
+
+                </div>
+
+            </section>
+
+            <!-- Saved Scholarships -->
+            <section class="content-section" id="saved">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Saved Scholarships</h2>
+                        <p>Your bookmarked opportunities.</p>
+                    </div>
+                </div>
+
+                <div id="savedList" class="saved-list">
+                    <p>No saved scholarships yet.</p>
+                </div>
+
+            </section>
+
+            <!-- Profile -->
+           
+<section class="content-section profile-section" id="profile">
+
+    <div class="section-heading">
+        <div>
+            <h2>My Profile</h2>
+            <p>Manage your academic and personal information.</p>
+        </div>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-avatar" id="profileAvatar">S</div>
+
+        <div class="profile-details">
+            <h3 id="profileName">Student</h3>
+            <p id="profileEmail">Loading...</p>
+
+            <p><strong>University:</strong>
+                <span id="profileUniversity">Not added</span>
+            </p>
+
+            <p><strong>Degree:</strong>
+                <span id="profileDegree">Not added</span>
+            </p>
+
+            <p><strong>Department:</strong>
+                <span id="profileDepartment">Not added</span>
+            </p>
+
+            <p><strong>Semester:</strong>
+                <span id="profileSemester">Not added</span>
+            </p>
+
+            <span class="profile-status">Email Verified</span>
+
+            <button type="button" id="editProfileBtn"
+                class="edit-profile-btn">
+                Edit Profile
+            </button>
+        </div>
+
+    </div>
+
+    <div class="edit-profile-form" id="editProfileForm"
+         style="display:none;">
+
+        <h3>Update Your Information</h3>
+
+        <label for="updatedName">Full Name</label>
+        <input type="text" id="updatedName"
+            placeholder="Enter your full name">
+
+        <label for="updatedUniversity">University Name</label>
+        <input type="text" id="updatedUniversity"
+            placeholder="Enter university name">
+
+        <label for="updatedDegree">Degree Program</label>
+        <input type="text" id="updatedDegree"
+            placeholder="e.g. BS Software Engineering">
+
+        <label for="updatedDepartment">Department</label>
+        <input type="text" id="updatedDepartment"
+            placeholder="Enter department">
+
+        <label for="updatedSemester">Current Semester</label>
+        <select id="updatedSemester">
+            <option value="">Select Semester</option>
+            <option>1st Semester</option>
+            <option>2nd Semester</option>
+            <option>3rd Semester</option>
+            <option>4th Semester</option>
+            <option>5th Semester</option>
+            <option>6th Semester</option>
+            <option>7th Semester</option>
+            <option>8th Semester</option>
+        </select>
+
+        <div class="profile-actions">
+            <button type="button" id="saveProfileBtn">
+                Save Changes
+            </button>
+
+            <button type="button" id="cancelProfileBtn">
+                Cancel
+            </button>
+        </div>
+
+        <p id="profileMessage"></p>
+
+    </div>
+
+</section>
+<script src="./js/api.js"></script>
+<script type="module" src="./js/dashboard.js"></script>
+</body>
+</main>
