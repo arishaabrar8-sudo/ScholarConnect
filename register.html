@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration | ScholarConnect</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/auth.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">S</span>
+                ScholarConnect
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#scholarships">Scholarships</a>
+                <a href="login.html">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="auth-section">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <div class="auth-icon">✦</div>
+                <h1>Create Your Account</h1>
+                <p>Join ScholarConnect and explore scholarship opportunities.</p>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+<p id="formMessage" class="form-message"></p>
+
+<button
+    type="button"
+    id="resendVerification"
+    class="resend-btn"
+    style="display: none;"
+>
+    Resend Verification Email
+</button>
+                <button type="submit" class="auth-btn">
+                    Create Account →
+                </button>
+
+            </form>
+
+            <p class="auth-footer">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">S</span>
+                ScholarConnect
+            </a>
+
+            <p>Connecting Students with Opportunities.</p>
+            <p class="copyright">© 2026 ScholarConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
