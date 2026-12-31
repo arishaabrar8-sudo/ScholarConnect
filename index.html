@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScholarConnect | Find Your Future</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">S</span>
+                ScholarConnect
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#scholarships">Scholarships</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="signup-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="eyebrow">
+                    YOUR FUTURE STARTS HERE
+                </span>
+
+                <h1>
+                    Unlock Your Potential.
+                    <span>Discover Scholarships.</span>
+                </h1>
+
+                <p>
+                    Explore educational opportunities, discover
+                    scholarships and take the next step towards
+                    achieving your academic dreams.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#scholarships" class="primary-btn">
+                        Explore Scholarships →
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Learn More
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    ✦ Discover opportunities. Build your future.
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-icon">🎓</div>
+
+                    <h3>Education Without Limits</h3>
+
+                    <p>
+                        Find opportunities that support
+                        your educational journey.
+                    </p>
+
+                    <div class="visual-stat">
+                        <span>Scholarship opportunities</span>
+                        <strong>Explore Now →</strong>
+                    </div>
+
+                </div>
+
+                <div class="floating-card">
+                    ✨ Your dreams deserve an opportunity
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Statistics -->
+    <section class="stats container">
+
+        <div class="stat-box">
+            <h2>Explore</h2>
+            <p>Scholarship Opportunities</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>Multiple</h2>
+            <p>Funding Categories</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>Global</h2>
+            <p>Educational Opportunities</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>Free</h2>
+            <p>Scholarship Discovery</p>
+        </div>
+
+    </section>
+
+
+    <!-- Scholarship Section -->
+    <section class="scholarship-section" id="scholarships">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">OPPORTUNITIES FOR YOU</span>
+
+                    <h2>Explore Scholarships</h2>
+
+                    <p>
+                        Find funding opportunities that match
+                        your educational goals.
+                    </p>
+                </div>
+
+                <a href="#scholarships" class="view-all">
+                    View All →
+                </a>
+
+            </div>
+
+
+            <!-- Search -->
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search scholarships, countries or categories..."
+                >
+
+                <button id="searchBtn">Search</button>
+
+            </div>
+
+
+            <!-- Category Filters -->
+            <div class="filters" id="categories">
+
+                <button class="filter-btn active" data-category="All">
+                    All
+                </button>
+
+                <button class="filter-btn" data-category="Merit-Based">
+                    Merit-Based
+                </button>
+
+                <button class="filter-btn" data-category="Need-Based">
+                    Need-Based
+                </button>
+
+                <button class="filter-btn" data-category="Fully Funded">
+                    Fully Funded
+                </button>
+
+                <button class="filter-btn" data-category="International">
+                    International
+                </button>
+
+            </div>
+
+
+            <!-- Scholarship Cards -->
+            <div class="scholarship-grid" id="scholarshipGrid">
+                <!-- JavaScript will generate cards here -->
+            </div>
+
+            <p id="noResults" class="no-results">
+                No scholarships found.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="container about-content">
+
+            <span class="eyebrow">ABOUT SCHOLARCONNECT</span>
+
+            <h2>Making Educational Opportunities Easier to Find.</h2>
+
+            <p>
+                ScholarConnect brings scholarship opportunities
+                together in one place. Our goal is to help students
+                discover funding options and make informed
+                decisions about their education.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">S</span>
+                ScholarConnect
+            </a>
+
+            <p>
+                Connecting Students with Opportunities.
+            </p>
+
+            <p class="copyright">
+                © 2026 ScholarConnect. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/api.js"></script>
+        <script src="js/script.js"></script>
+</body>
+</html>
