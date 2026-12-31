@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    
+</body>
+</html>
+<main class="login-page">
+
+    <div class="login-wrapper">
+
+        <!-- Left Welcome Panel -->
+        <section class="login-welcome">
+
+            <div class="welcome-content">
+                <h2>ScholarConnect</h2>
+
+                <div class="welcome-line"></div>
+
+                <h1>Your Future<br>Starts Here.</h1>
+
+                <p>
+                    Discover scholarships, explore opportunities
+                    and take the next step towards your dreams.
+                </p>
+
+                <div class="welcome-note">
+                    Empowering Students. Connecting Opportunities.
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Right Login Form -->
+        <section class="login-form-section">
+
+            <div class="login-form-card">
+
+                <span class="login-label">WELCOME BACK</span>
+
+                <h1>Sign In</h1>
+
+                <p class="login-description">
+                    Enter your details to access your account.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="login-field">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="login-field">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        Login to Account
+                    </button>
+
+                    <p id="loginMessage" class="form-message"></p>
+
+                </form>
+
+                <p class="login-register">
+                    Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </p>
+
+                <a href="index.html" class="login-home">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+<script type="module" src="./js/login.js"></script>
+</main>
